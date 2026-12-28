@@ -6,7 +6,7 @@ This project analyzes Amazon product pricing trends before, during, and after Cy
 
 Business Question
 
-When did prices drop, and how fast did they come back after Cyber Monday?**
+When did prices drop, and how fast did they come back after Cyber Monday?
 
 Dataset Overview
 
